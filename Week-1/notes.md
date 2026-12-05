@@ -6,3 +6,5 @@
 | Valid Anagram        | Sorted ()    | First time using sorted()                 |
 | Valid Anagram        | Hasmap     | Logic issue |
 | Group Anagrams    | Hashmap, Dict| Could not understand Dict method|
+| Valid Palindrome  | Two Pointers | New concept  |
+| Reverse String    | Two Pointers | Understood concept but logic issue |
